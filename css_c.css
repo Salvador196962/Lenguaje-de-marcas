@@ -1,0 +1,33 @@
+table {
+	width: 1000px;
+	text-align: center;
+	border: 1px solid black;
+	font-weight: bold;
+}
+
+td {
+	border: 1px solid black;
+}
+
+th {
+	border: 1px solid black;
+}
+
+.f1 {
+	background-color: lightgreen;
+}
+
+.c2 {
+	background-color: lightblue;
+	text-align: left;
+}
+
+.red {
+	color: red;
+}
+
+.c6 {
+	background-color: pink;
+	text-align: right;
+	vertical-align: bottom;
+}
